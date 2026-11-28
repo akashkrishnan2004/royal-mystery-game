@@ -157,7 +157,7 @@ export default function Setup({ onStart }) {
             return (
               <div
                 key={roleName}
-                className="rounded-xl border border-purple-500/20 bg-purple-500/5 p-4"
+                className="rounded-xl border border-purple-500/20 bg-purple-500/5 p-4 text-center"
               >
                 <span className="text-2xl">{role.emoji}</span>
 
@@ -174,7 +174,7 @@ export default function Setup({ onStart }) {
           Additional Roles
         </h3>
 
-        <div className="mt-3 grid grid-cols-2 gap-3 sm:grid-cols-3">
+        <div className="mt-3 grid grid-cols-2 gap-3 text-center sm:grid-cols-3 ">
           {OPTIONAL_ROLES.map((roleName) => {
             const role = ROLES.find((r) => r.name === roleName);
 
