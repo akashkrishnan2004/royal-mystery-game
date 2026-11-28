@@ -45,7 +45,18 @@ export default  function Footer() {
           </p>
 
           <p className="flex items-center gap-1.5">
-            Made with
+            Made by 
+            <span className=" fill-pink-500 text-pink-500 md:text-xs ">
+              <a
+                href="https://akashkrishnan-portfolio.netlify.app/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="hover:underline"
+              >
+                Akash Krishnan
+              </a>
+            </span>
+            with
             <Heart
               size={13}
               className="fill-pink-500 text-pink-500"
